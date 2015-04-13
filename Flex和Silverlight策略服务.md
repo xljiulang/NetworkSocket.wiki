@@ -7,3 +7,10 @@ FlexPolicyServer提供了Flex的策略服务，实例化并启动监听即可
 var flexPolicyServer = new NetworkSocket.Policies.FlexPolicyServer();
 flexPolicyServer.StartListen();
 ```
+
+##### 启动silverlight策略服务
+SilverlightPolicyServer提供了silverlight的策略服务，实例化并启动监听即可
+```
+var silverlightPolicyServer = new NetworkSocket.Policies.SilverlightPolicyServer();
+silverlightPolicyServer.StartListen();
+```
