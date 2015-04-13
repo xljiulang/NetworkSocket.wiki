@@ -3,5 +3,7 @@
 
 ##### 启动Flex策略服务
 FlexPolicyServer提供了Flex的策略服务，实例化并启动监听即可
-``var flexPolicyServer = new NetworkSocket.Policies.FlexPolicyServer();``
-``flexPolicyServer.StartListen();``
+```
+var flexPolicyServer = new NetworkSocket.Policies.FlexPolicyServer();
+flexPolicyServer.StartListen();
+```
